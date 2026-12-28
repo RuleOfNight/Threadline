@@ -1,0 +1,8 @@
+{
+  "range": [2, 3],
+  "versions": [
+    ["function send() {", "  save()", "  notify()", "}"],
+    ["function send() {", "  trace()", "  save()", "  notify()", "}"],
+    ["// version 3", "function send() {", "  trace()", "  save()", "  notify()", "}"]
+  ]
+}

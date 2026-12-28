@@ -1,0 +1,8 @@
+{
+  "range": [2, 3],
+  "versions": [
+    ["function send() {", "  save()", "  notify()", "}"],
+    ["function send() {", "  save()", "  flush()", "  notify()", "}"],
+    ["function send() {", "  save()", "  notify()", "}"]
+  ]
+}

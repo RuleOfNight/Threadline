@@ -1,0 +1,26 @@
+{
+  "name": "threadline-review",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Trace an inline review comment across versions of a file, with reproducible rule citations",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.14"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs && node src/viewer.mjs --check",
+    "demo": "node src/review.mjs examples/revert.json",
+    "prove": "node src/proof.mjs make",
+    "verify": "node src/proof.mjs check",
+    "replay": "node src/proof.mjs replay",
+    "viewer": "node src/viewer.mjs"
+  },
+  "dependencies": {
+    "@knolo/box": "0.1.2",
+    "@knolo/cli": "6.2.11",
+    "@knolo/core": "6.2.4",
+    "@knolo/mcp": "0.2.4",
+    "@knolo/tools": "0.2.2"
+  }
+}

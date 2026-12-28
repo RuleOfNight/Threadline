@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Threadline · Review history</title>
+<style>/* STYLES */</style>
+</head>
+<body>
+<header><div class="wrap mast"><b><svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#163c35"/><path d="M8 8v7q0 4 4 4h8q4 0 4 5M24 8v3q0 4-4 4h-4" fill="none" stroke="#9fedc8" stroke-width="2"/><g fill="#f6fff8"><circle cx="8" cy="8" r="2.7"/><circle cx="24" cy="8" r="2.7"/><circle cx="24" cy="24" r="2.7"/></g></svg>Threadline</b><span>Review history</span><small>Offline demo</small></div></header>
+<main class="wrap">
+<div class="intro"><div><h1>Can this comment move?</h1><p>Track a selection across revisions. See what gets lost when a diff skips the middle.</p></div><button id="edit" aria-expanded="false" aria-controls="editor">Edit example</button></div>
+<div id="cases" class="cases" role="group" aria-label="Example histories"></div>
+<form id="editor" hidden><div id="fields"></div><div class="bar"><label>First line <input id="lo" type="number" min="1" required></label><label>Last line <input id="hi" type="number" min="1" required></label><button class="apply" type="submit">Compare</button><button type="button" id="cancel">Cancel</button></div><p id="problem" role="alert"></p></form>
+<section id="story" aria-label="Revision history">
+<div class="bar"><strong id="topic"></strong><label class="switch"><input id="middle" type="checkbox" checked> Include middle revision</label></div>
+<div class="history" id="versions"></div>
+</section>
+<section class="verdict" aria-live="polite" id="result"></section>
+<details id="proof"><summary>Knolo evidence for this decision</summary><div id="proofbody"></div></details>
+<footer>Exact lines · All maximum ordered matches · 1-based, inclusive ranges<br>Continuity depends on supplied revisions. This demo never posts or resolves a comment.</footer>
+</main>
+<script>/* GENERATED */</script>
+</body>
+</html>
